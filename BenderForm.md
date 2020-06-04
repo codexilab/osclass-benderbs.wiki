@@ -2,9 +2,9 @@
 
 What's new? Three new methods are added to build **select**, **textarea** and **input fields**. Deals with a better way to build form fields customized in `benderbs/includes/frm/Form.form.class.php`:
 
-- select(array $attr, array $options)
-- textarea(array $attr)
-- input(array('type' => 'type input'))
+- [select(array $attr, array $options)](https://github.com/codexilab/osclass-benderbs/wiki/BenderForm#select-selectarray-attr-array-options)
+- [textarea(array $attr)](https://github.com/codexilab/osclass-benderbs/wiki/BenderForm/_edit#textarea-textareaarray-attr)
+- [input(array('type' => 'type input'))](https://github.com/codexilab/osclass-benderbs/wiki/BenderForm#input-typetext-inputarraytype--text)
 
 ## Examples of how to use
 
