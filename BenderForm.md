@@ -2,9 +2,9 @@
 
 This class, in my opinion, deals with a better way to build form fields, it deals with its subsequent and free customization.
 
-## How work?
+## How work? <select></select>
 
-### <select>
+### `<select>`
 
 Building our first select. For example, we want to add a new field select to our custom AlertForm (CustomAlertForm) class in `benderbs/includes/frm/Alert.form.class.php`:
 
@@ -33,6 +33,8 @@ class CustomAlertForm extends BenderForm {
 }
 ```
 
+The value assigned to `'option' => 'Lorem 1'` or `$options[0]['option'] = 'Lorem 1'` will between `<option>Lorem 1</option>`.
+
 ```php
 CustomAlertForm::custom_select_example();
 ```
@@ -46,9 +48,7 @@ Output:
 </select>
 ```
 
-The value assigned to `'option' => 'Lorem 1'` or `$options[0]['option'] = 'Lorem 1'` will between `<option>Lorem 1</option>`.
-
-### <textarea>
+### `<textarea>`
 
 ```php
 /**
@@ -62,6 +62,9 @@ class CustomAlertForm extends BenderForm {
 }
 ```
 
+The value assigned to `'value' => 'Hello world'` will between `<textarea>Hello world</textarea>`.
+
+
 ```php
 CustomAlertForm::custom_textarea_example();
 ```
@@ -71,6 +74,3 @@ Output:
 ```html
 <textarea id="loremId" name="loremId" class="form-control">Hello world</textarea>
 ```
-
-The value assigned to `'value' => 'Hello world'` will between `<textarea>Hello world</textarea>`.
-
