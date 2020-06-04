@@ -1,6 +1,10 @@
 # New class Form (BenderForm)
 
-This class, in my opinion, deals with a better way to build form fields, it deals with its subsequent and free customization.
+What's new? Three new methods are added to build **select**, **textarea** and **input fields**. Deals with a better way to build form fields customized in `benderbs/includes/frm/Form.form.class.php`:
+
+- select(array $attr, array $options)
+- textarea(array $attr)
+- input(array('type' => 'type input'))
 
 ## Examples of how to use
 
