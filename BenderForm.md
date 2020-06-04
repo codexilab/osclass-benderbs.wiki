@@ -74,3 +74,42 @@ Output:
 ```html
 <textarea id="loremId" name="loremId" class="form-control">Hello world</textarea>
 ```
+
+### `<input type="email">`
+
+This is applied in a real example:
+
+```php
+/**
+ * Class AlertForm
+ */
+class CustomAlertForm extends BenderForm {
+
+    public static function email_text() {
+        $attr = array(
+            'type'  => 'email',
+            'name'  => 'alert_email',
+            'value' => '',
+            'class' => 'form-control form-control-light mb-2'
+        );
+
+        if (osc_logged_user_email() == '') $attr['placeholder'] = self::default_email_text();
+            
+        parent::input($attr);
+        return true;
+    }
+    
+}
+```
+
+```php
+CustomAlertForm::email_text();
+```
+
+Output:
+
+```html
+<input type="email" name="alert_email" value="" class="form-control form-control-light mb-2" placeholder="Enter your email">
+```
+
+If there is no user email logged in, simply the placeholder attribute will not appear, because it is dynamically conditioned.
