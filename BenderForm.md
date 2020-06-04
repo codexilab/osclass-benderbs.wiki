@@ -75,6 +75,39 @@ Output:
 <textarea id="loremId" name="loremId" class="form-control">Hello world</textarea>
 ```
 
+### `<input type="text">`
+
+```php
+/**
+ * Class AlertForm
+ */
+class CustomAlertForm extends BenderForm {
+
+    public static function input_text_example() {
+        $attr = array(
+            'type'  => 'text',
+            'name'  => 'computer',
+            'value' => '16',
+            'class' => 'form-control'
+        );
+            
+        parent::input($attr);
+        return true;
+    }
+
+}
+```
+
+```php
+CustomAlertForm::input_text_example();
+```
+
+Output:
+
+```html
+<input type="text" id="computer" name="computer" value="16" class="form-control">
+```
+
 ### `<input type="email">`
 
 This is applied in a real example:
@@ -84,6 +117,10 @@ This is applied in a real example:
  * Class AlertForm
  */
 class CustomAlertForm extends BenderForm {
+
+    public static function default_email_text() {
+        return __('Enter your e-mail');
+    }
 
     public static function email_text() {
         $attr = array(
@@ -109,7 +146,7 @@ CustomAlertForm::email_text();
 Output:
 
 ```html
-<input type="email" name="alert_email" value="" class="form-control form-control-light mb-2" placeholder="Enter your email">
+<input type="email" name="alert_email" id="alert_email" value="" class="form-control form-control-light mb-2" placeholder="Enter your email">
 ```
 
 If there is no user email logged in, simply the placeholder attribute will not appear, because it is dynamically conditioned.
