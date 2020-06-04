@@ -1,0 +1,74 @@
+# New class Form (BenderForm)
+
+This class, in my opinion, deals with a better way to build form fields, it deals with its subsequent and free customization.
+
+## How work? Building our first select
+
+For example, we want to add a new field select to our custom AlertForm (CustomAlertForm) class in `benderbs/includes/frm/Alert.form.class.php`:
+
+```php
+/**
+ * Class AlertForm
+ */
+class CustomAlertForm extends BenderForm {
+
+    public static function custom_select_example() {
+        $attr = array(
+            'id'    => 'lorem',
+            'name'  => 'lorem',
+            'class' => 'form-control'
+        );
+
+        $options = array(
+            array('value' => 'lorem1', 'option' => 'Lorem 1'),
+            array('value' => 'lorem2', 'option' => 'Lorem 2', 'selected' => 'selected')
+        );
+        
+        parent::select($attr, $options);
+        return true;
+    }
+  
+}
+```
+
+```php
+CustomAlertForm::custom_select_example();
+```
+
+Output:
+
+```html
+<select id="lorem" name="lorem" class="form-control">
+    <option value="lorem1">Lorem 1</option>
+    <option value="lorem2" selected="selected">Lorem 2</option>
+</select>
+```
+
+The value assigned to `'option' => 'Lorem 1'` or `$options[0]['option'] = 'Lorem 1'` will between `<option>Lorem 1</option>`.
+
+## Textarea
+
+```php
+/**
+ * Class AlertForm
+ */
+class CustomAlertForm extends BenderForm {
+    public static function custom_textarea_example() {
+        parent::textarea(array('id' => 'loremId', 'name' => 'loremId', 'value' => 'Hello world', 'class' => 'form-control'));
+        return true;
+    }
+}
+```
+
+```php
+CustomAlertForm::custom_textarea_example();
+```
+
+Output:
+
+```html
+<textarea id="loremId" name="loremId" class="form-control">Hello world</textarea>
+```
+
+The value assigned to `'value' => 'Hello world'` will between <textarea>Hello world</textarea>.
+
