@@ -2,9 +2,9 @@
 
 This class, in my opinion, deals with a better way to build form fields, it deals with its subsequent and free customization.
 
-## How work? <select></select>
+## Examples of how to use
 
-### `<select>`
+### `<select>` `select(array $attr, array $options)`
 
 Building our first select. For example, we want to add a new field select to our custom AlertForm (CustomAlertForm) class in `benderbs/includes/frm/Alert.form.class.php`:
 
@@ -48,7 +48,7 @@ Output:
 </select>
 ```
 
-### `<textarea>`
+### `<textarea>` `textarea(array $attr)`
 
 ```php
 /**
@@ -75,7 +75,7 @@ Output:
 <textarea id="loremId" name="loremId" class="form-control">Hello world</textarea>
 ```
 
-### `<input type="text">`
+### `<input type="text">` `input(array('type' => 'text'))`
 
 ```php
 /**
@@ -108,7 +108,7 @@ Output:
 <input type="text" id="computer" name="computer" value="16" class="form-control">
 ```
 
-### `<input type="email">`
+### `<input type="email">` `input(array('type' => 'email'))`
 
 This is applied in a real example:
 
@@ -149,4 +149,34 @@ Output:
 <input type="email" name="alert_email" id="alert_email" value="" class="form-control form-control-light mb-2" placeholder="Enter your email">
 ```
 
-If there is no user email logged in, simply the placeholder attribute will not appear, because it is dynamically conditioned.
+If there is no user email logged in, simply the **placeholder attribute** will not appear, because it is dynamically conditioned.
+
+
+### `<input type="hidden">` ``input(array('type' => 'hidden'))``
+
+```php
+/**
+ * Class AlertForm
+ */
+class CustomAlertForm extends BenderForm {
+
+    protected static function generic_input_hidden($name, $value)
+    {
+        self::input(array('type' => 'hidden', 'name' => $name, 'value' => $value));
+    }
+
+}
+```
+
+```php
+CustomAlertForm::generic_input_hidden('computerId', '16');
+```
+
+Output:
+
+```html
+<input type="hidden" id="computerId" name="computerId" value="16">
+```
+### `<input type="password">` ``input(array('type' => 'password'))``
+
+### `<input type="checkbox">` ``input(array('type' => 'checkbox'))``
