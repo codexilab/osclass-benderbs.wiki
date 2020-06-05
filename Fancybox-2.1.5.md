@@ -26,6 +26,7 @@ osc_add_hook('footer', function() { ?>
 	</script>
 <?php });
 ```
+
 This script will dock at the bottom of the footer near the `</body>`.
 
 ### Modifying the Carousel
