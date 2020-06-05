@@ -1,5 +1,6 @@
 * [Home](https://github.com/codexilab/osclass-benderbs/wiki)
 * [BenderForm](https://github.com/codexilab/osclass-benderbs/wiki/BenderForm)
+* [Generate modals](https://github.com/codexilab/osclass-benderbs/wiki/Generate-modals)
 * [Install gallery](https://github.com/codexilab/osclass-benderbs/wiki/Install-gallery)
   * [Fancybox 2.1.5](https://github.com/codexilab/osclass-benderbs/wiki/Fancybox-2.1.5)
   * [Bootstrap Lightbox 3.5.0](https://github.com/codexilab/osclass-benderbs/wiki/Bootstrap-Lightbox-3.5.0)
