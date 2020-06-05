@@ -5,6 +5,33 @@ Open `item.php` and put it this at the start in PHP code:
 ### CSS & JS
 
 ```php
+osc_enqueue_style('magnific-popup', 'https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/magnific-popup.min.css');
+
+osc_add_hook('footer', function() { ?>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.min.js"></script>
+	<script>
+	(function() {
+		$('.img-link').magnificPopup({
+
+		gallery: {
+		enabled: true
+		},
+		removalDelay: 300, // Delay in milliseconds before popup is removed
+		mainClass: 'mfp-with-zoom', // this class is for CSS animation below
+		type:'image'
+		});
+	}());
+	</script>
+<?php });
+```
+
+This script will dock at the bottom of the footer near the `</body>`.
+
+### Modifying the Carousel
+
+Identify the entire section of the Bootstrap Carousel and replace it with this code:
+
+```php
 <?php if (osc_images_enabled_at_items()) : ?>
 	
 	<?php if (osc_count_item_resources() > 0) : ?>
