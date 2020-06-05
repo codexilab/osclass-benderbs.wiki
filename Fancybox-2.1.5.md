@@ -83,3 +83,7 @@ Identify the entire section of the Bootstrap Carousel and replace it with this c
 <?php endif; // if (osc_images_enabled_at_items()) ?>
 ```
 
+### Source
+
+Image Gallery using bootstrap 4 (from Bootsnipp)
+[https://s.bootsnipp.com/iframe/aMGnk](https://s.bootsnipp.com/iframe/aMGnk)
