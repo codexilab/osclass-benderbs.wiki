@@ -1,25 +1,6 @@
 # Modals
 
-There is a generic modal in `footer.php` with id `#genModal` that is empty, waiting for it to be populated with information and then called:
-
-```html
-<!-- General Modal -->
-<div class="modal fade" id="genModal" tabindex="-1" role="dialog">
-    <div class="modal-dialog">
-        <div class="modal-content">
-            <div class="modal-header"></div>
-            <div class="modal-body text-center">
-                <div class="d-flex justify-content-center">
-                    <div class="spinner-border" role="status">
-                        <span class="sr-only">Loading...</span>
-                    </div>
-                </div>
-            </div>
-            <div class="modal-footer"></div>
-        </div>
-    </div>
-</div>
-```
+There is a generic modal in [`footer.php`](https://github.com/codexilab/osclass-benderbs/blob/master/benderbs/footer.php) with id `#genModal` that is empty, waiting for it to be populated with information and then called:
 
 The process for calling the modal can be as follows, assuming there is a link to the css `.my_custom_modal` class:
 
