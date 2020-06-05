@@ -1,6 +1,6 @@
 # New class Form (BenderForm)
 
-What's new? Three new methods are added to build **select**, **textarea** and **input fields**. Deals with a better way to build form fields customized in `benderbs/includes/frm/Form.form.class.php`:
+What's new? Three new methods are added to build **select**, **textarea** and **input fields**. Deals with a better way to build form fields customized in [`benderbs/includes/frm/Form.form.class.php`](https://github.com/codexilab/osclass-benderbs/blob/master/benderbs/includes/frm/Form.form.class.php):
 
 - [select(array $attr, array $options)](https://github.com/codexilab/osclass-benderbs/wiki/BenderForm#select-selectarray-attr-array-options)
 - [textarea(array $attr)](https://github.com/codexilab/osclass-benderbs/wiki/BenderForm#textarea-textareaarray-attr)
@@ -10,7 +10,7 @@ What's new? Three new methods are added to build **select**, **textarea** and **
 
 ### `<select>` `select(array $attr, array $options)`
 
-Building our first select. For example, we want to add a new field select to our custom AlertForm (CustomAlertForm) class in `benderbs/includes/frm/Alert.form.class.php`:
+Building our first select. For example, we want to add a new field select to our custom AlertForm ([CustomAlertForm](https://github.com/codexilab/osclass-benderbs/blob/master/benderbs/includes/frm/Alert.form.class.php)):
 
 ```php
 /**
