@@ -1,4 +1,4 @@
-# New class Form (BenderForm)
+# New class Form (CustomForm)
 
 What's new? Three new methods are added to build **select**, **textarea** and **input fields**. Deals with a better way to build form fields customized in [`benderbs/includes/frm/Form.form.class.php`](https://github.com/codexilab/osclass-benderbs/blob/master/benderbs/includes/frm/Form.form.class.php):
 
@@ -16,7 +16,7 @@ Building our first select. For example, we want to add a new field select to our
 /**
  * Class AlertForm
  */
-class CustomAlertForm extends BenderForm {
+class CustomAlertForm extends CustomForm {
 
     public static function custom_select_example() {
         $attr = array(
@@ -58,7 +58,7 @@ Output:
 /**
  * Class AlertForm
  */
-class CustomAlertForm extends BenderForm {
+class CustomAlertForm extends CustomForm {
     public static function custom_textarea_example() {
         parent::textarea(array('id' => 'loremId', 'name' => 'loremId', 'value' => 'Hello world', 'class' => 'form-control'));
         return true;
@@ -85,7 +85,7 @@ Output:
 /**
  * Class AlertForm
  */
-class CustomAlertForm extends BenderForm {
+class CustomAlertForm extends CustomForm {
 
     public static function input_text_example() {
         $attr = array(
@@ -120,7 +120,7 @@ This is applied in a real example:
 /**
  * Class AlertForm
  */
-class CustomAlertForm extends BenderForm {
+class CustomAlertForm extends CustomForm {
 
     public static function default_email_text() {
         return __('Enter your e-mail');
@@ -162,7 +162,7 @@ If there is no user email logged in, simply the **placeholder attribute** will n
 /**
  * Class AlertForm
  */
-class CustomAlertForm extends BenderForm {
+class CustomAlertForm extends CustomForm {
 
     protected static function generic_input_hidden($name, $value)
     {
